@@ -1,0 +1,166 @@
+{
+  "basics": {
+    "name": "Dhairya Kumar Soni",
+    "email": "sonidhairya160@gmail.com",
+    "phone": "+91 99939 79695",
+    "url": "https://dhairya-soni.vercel.app",
+    "location": {
+      "city": "Pune",
+      "country": "India"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "dhairya160",
+        "url": "https://linkedin.com/in/dhairya160"
+      },
+      {
+        "network": "GitHub",
+        "username": "dhairyasonix",
+        "url": "https://github.com/dhairyasonix"
+      }
+    ],
+    "summary": "Frontend Engineer with 2+ years of experience delivering high-performance, scalable, and responsive web applications. Proficient in React.js, Redux, JavaScript/TypeScript, HTML5, CSS3, Tailwind CSS, and REST API integration."
+  },
+  "work": [
+    {
+      "name": "Cognizant",
+      "position": "Junior Software Engineer",
+      "location": "Pune, India",
+      "startDate": "2022-06-01",
+      "endDate": "2024-09-01",
+      "summary": "Worked on enterprise-grade financial applications using React.js and .NET MVC backend.",
+      "highlights": [
+        "Reduced page load time by 30% using REST APIs",
+        "Migrated .NET apps to .NET Core for +15% performance",
+        "Built reusable components with Tailwind CSS and Redux",
+        "Secured APIs using proper access control",
+        "Integrated code into CI/CD pipelines"
+      ]
+    },
+    {
+      "name": "Cognizant",
+      "position": "Software Engineer Intern",
+      "location": "Pune, India",
+      "startDate": "2022-02-01",
+      "endDate": "2022-06-01",
+      "summary": "Internship focused on onboarding UI and test automation",
+      "highlights": [
+        "Developed interactive React components",
+        "Improved Lighthouse scores by 20%",
+        "Wrote tests using Jest & React Testing Library"
+      ]
+    },
+    {
+      "name": "CH Point",
+      "position": "Frontend Developer Intern",
+      "location": "Durg, India",
+      "startDate": "2021-06-01",
+      "endDate": "2022-01-01",
+      "summary": "Frontend development for responsive web apps",
+      "highlights": [
+        "Built SPA with 99% mobile coverage",
+        "Reduced asset size by 35% with optimized bundling",
+        "Introduced GSAP animations for better UX"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Bhilai Institute of Technology",
+      "area": "Electronics & Telecommunication Engineering",
+      "studyType": "Bachelor",
+      "startDate": "2018-08-01",
+      "endDate": "2022-06-01"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Cineflix GPT",
+      "description": "AI-powered movie recommendation app using DeepSeek AI, TMDB, and Hugging Face APIs",
+      "url": "https://cineflix-ai.vercel.app",
+      "keywords": [
+        "React",
+        "Redux",
+        "Tailwind CSS",
+        "Firebase",
+        "DeepSeek AI"
+      ],
+      "highlights": [
+        "Reduced API calls by 30% with caching",
+        "Secured sessions with Firebase Auth",
+        "Integrated TMDB and Hugging Face APIs"
+      ]
+    },
+    {
+      "name": "Bunny Basket",
+      "description": "Bakery e-commerce platform with animations and cart management",
+      "url": "https://bunnybasket.vercel.app",
+      "keywords": [
+        "React",
+        "Tailwind CSS",
+        "Context API",
+        "Vite",
+        "SSR"
+      ],
+      "highlights": [
+        "Used Spline 3D animation for interactivity",
+        "Managed cart via Context API and LocalStorage",
+        "Implemented SSR and lazy loading"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "JavaScript from Zero to Expert"
+    },
+    {
+      "name": "Responsive Web Design"
+    },
+    {
+      "name": "GitHub Copilot & Prompt Engineering"
+    },
+    {
+      "name": "Python for Everybody"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend Development",
+      "keywords": [
+        "React.js",
+        "Redux",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "name": "Tools & Testing",
+      "keywords": [
+        "Git",
+        "Webpack",
+        "Vite",
+        "Chrome DevTools",
+        "Figma",
+        "Jest",
+        "React Testing Library"
+      ]
+    },
+    {
+      "name": "Design Principles",
+      "keywords": [
+        "Responsive Design",
+        "Lazy Loading",
+        "Modular UI",
+        "SSR",
+        "LocalStorage"
+      ]
+    }
+  ],
+  "awards": [],
+  "languages": [],
+  "references": [],
+  "volunteer": []
+}
